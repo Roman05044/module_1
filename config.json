@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "themeColor": "#f4f4f9",
+  "baseDocumentPath": "./base_document.txt",
+  "logFilePath": "./app.log",
+  "reportFilePath": "./report.txt"
+}
